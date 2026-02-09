@@ -3678,7 +3678,7 @@ static int __init ch9344_init(void)
 		return -ENOMEM;
 #endif
 	ch9344_tty_driver->driver_name = "kaikaku_serial",
-	ch9344_tty_driver->name = "KKU-Serial-",
+	ch9344_tty_driver->name = "kku-serial-",
 	ch9344_tty_driver->major = CH9344_TTY_MAJOR,
 	ch9344_tty_driver->minor_start = 0,
 	ch9344_tty_driver->type = TTY_DRIVER_TYPE_SERIAL,
